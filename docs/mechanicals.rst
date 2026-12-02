@@ -8,6 +8,8 @@ the unit will need to be mounted on the heat sinking mounting plate shipped with
 
 X3 SCD Drawing: :download:`PDF <media/SCD_Mechanical_X3.pdf>`
 
+X3 STEP file: :download:`STEP <media/Package_Outline-X3,Anello_Photonics-2026-08-31.STEP>`
+
 .. figure:: media/SCD_Mechanical_X3.png
    :align: center
 
