@@ -248,7 +248,7 @@ Full Parameter list for NMEA0183 messaging over serial
 +--------------------+---------+--------------------------------------------------------------------------+
 | SER_TEL2_BAUD      | 921600  | Baud rate for RS232-2 when used for NMEA0183 output.                     |
 +--------------------+---------+--------------------------------------------------------------------------+
-| NM_GNSS_CFG        | 0       | Enables a secondary input-only serial port for external NMEA0183         |
+| NM_GNSS_CFG        | 0       | Enables a secondary serial port for external NMEA0183                    |
 |                    |         | GNSS input. Set to ``1`` for RS232-1 or ``2`` for RS232-2.               |
 +--------------------+---------+--------------------------------------------------------------------------+
 | NM_GNSS_ODR_GGA    | 1       | Output data rate for GGA messages over NM_GNSS serial (Hz)               |
