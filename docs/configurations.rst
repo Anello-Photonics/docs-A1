@@ -253,10 +253,11 @@ Full Parameter list for NMEA0183 messaging over serial
 +--------------------+---------+--------------------------------------------------------------------------+
 | NM_GNSS_ODR_GGA    | 1       | Output data rate for GGA messages over NM_GNSS serial (Hz)               |
 +--------------------+---------+--------------------------------------------------------------------------+
-| RTCM_CFG           | 0       | Enables a secondary input-only serial port for raw RTCM corrections      |
+| RTCM_CFG           | 0       | Enables a secondary serial port for raw RTCM corrections                 |
 |                    |         | for RTK. Set to ``1`` for RS232-1 or ``2`` for RS232-2.                  |
 +--------------------+---------+--------------------------------------------------------------------------+
-| RTCM_GGA_ODR       | 1       | Output data rate for GGA messages over serial (Hz)                       |
+| RTCM_GGA_ODR       | 1       | Output data rate (Hz) for GGA messages over serial for port specified by |
+|                    |         | RTCM_CFG                                                                 |
 +--------------------+---------+--------------------------------------------------------------------------+
 
 .. _nmea0183-over-udp-parameters:
