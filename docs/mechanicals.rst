@@ -6,6 +6,7 @@ The ANELLO Aerial INS (P/N 10001601) features a 22 pin MIL-DTL-38999 connector. 
 
 Aerial INS SCD Drawing: :download:`PDF <media/10001601-25,R01_Prelim-SCD,Arial_INS,A_Series.PDF>`
 
+Aerial INS STEP file: :download:`STEP <media/Package_Outline-Aerial_INS,Anello_Photonics-2026-12-01.STEP>`
 
 .. figure:: media/SCD_Mechanical_Aerial_INS.png
    :align: center
