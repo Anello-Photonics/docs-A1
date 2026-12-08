@@ -6,8 +6,7 @@ The ANELLO Maritime INS (P/N 10001301) features a 22 pin MIL-DTL-38999 connector
 
 Maritime INS SCD Drawing: :download:`PDF <media/100013R03-Outline_DrawingMaritime_INS.pdf>`
 
-Maritime INS STEP file: :download:`STEP <media/Package_Outline-Maritime_INS-2025-10-27.STEP>`
-
+Maritime INS STEP file: :download:`STEP <media/Package_Outline-Maritime_INS,Anello_Photonics-2026-12-01.STEP>`
 
 .. figure:: media/SCD_Mechanical_Maritime_INS_A0.png
    :align: center
