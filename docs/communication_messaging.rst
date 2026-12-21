@@ -463,6 +463,44 @@ over MAVLink.
 +-------+------------+---------------------------------------------------------------+
 
 
+2.1.3.6. PAPUPD: Position / Heading Update (ANELLO Proprietary) 
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+This message can be used to pass in an external position and heading from user input. This message defines both an ALIGN mode (meant to be used when stationary on ground) and a NAV mode (meant to map-match position reset during GPS denied periods).
+
+**Message Format**::
+
+    $PAPUPD,hhmmss.ss,PX,PY,PZ,H_acc,V_acc,Y,Y_acc,A*hh
+
+
++-------+------------+---------------------------------------------------------------+
+| Index | Part       | Description                                                   |
++=======+============+===============================================================+
+| 1     | hhmmss.ss  | UTC time field. This field may be left empty, but the comma   |
+|       |            | position is required.                                         |
++-------+------------+---------------------------------------------------------------+
+| 2     | PX         | Latitude in degrees (signed; +N / -S)                         |
++-------+------------+---------------------------------------------------------------+
+| 3     | PY         | Longitude in degrees (signed; +E / -W)                        |
++-------+------------+---------------------------------------------------------------+
+| 4     | PZ         | Altitude above mean sea level (meters)                        |
++-------+------------+---------------------------------------------------------------+
+| 5     | H_acc      | Horizontal accuracy / uncertainty (meters)                    |
++-------+------------+---------------------------------------------------------------+
+| 6     | V_acc      | Vertical accuracy / uncertainty (meters)                      |
++-------+------------+---------------------------------------------------------------+
+| 7     | Y          | Heading / yaw (degrees, typically 0..360)                     |
++-------+------------+---------------------------------------------------------------+
+| 8     | Y_acc      | Heading accuracy / uncertainty (degrees)                      |
++-------+------------+---------------------------------------------------------------+
+| 9     | A          | ALIGN/NAV control, "0" = ALIGN, "1" = NAV                     |
++-------+------------+---------------------------------------------------------------+
+| 10    | hh         | NMEA checksum (hex)                                           |
++-------+------------+---------------------------------------------------------------+
+
+.. note::
+   Aerial INS uses fields 2 through 9 from this sentence.
+
+Logged topic: nmea_upd
 
 
 
